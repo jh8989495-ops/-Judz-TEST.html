@@ -1,0 +1,114 @@
+ body{
+        margin: 0;
+    }
+    .header{
+     background-color: #f3f3ee;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 10px 50px;
+ }
+    .logo{background-color: #9f9f8c;
+        width: 200px;
+    }
+    .header_links a {
+        color: black;
+        padding: 5px 25px;
+        text-decoration: none;
+        border-radius: 15px;
+    }
+    .header_links a:hover {
+       background-color:#9f9f8c ;
+    }
+    .header_links button {
+        background-color: #9f9f8c;
+        color: black;
+        padding: 5px 25px;
+        border-radius: 15px;
+        border: none;
+    }
+    .header_links button:hover {
+        background-color: #babaac;
+    }
+    .landing_page{
+        background-color: #f3f3ee;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 100px;
+        border-radius: 0 0 50px 50px;
+ }
+    
+    .btn{
+         background-color: #9f9f8c;
+        color: black;
+        padding: 5px 25px;
+        border-radius: 15px;
+        border: none;
+    }
+    .btn:hover{
+        background-color: #babaac;
+    }
+    .header_links button:hover {
+        background-color: #e5e5da;
+    }
+    .pic img{
+        width: 250px;
+        border-radius: 20px;
+    }
+    .search-button input{
+        padding: 0 10px;
+        border-radius: 50px;
+        border: none;
+        outline: none;
+        height: 30px;
+    }
+    .search-button button{
+        position: absolute;
+        left: 200px;
+        height: 30px;
+    }
+    .left {
+        width: 700px ;
+    }
+    .Trending {
+         padding: 25px 100px;
+    }
+    .Trending span {
+        color: #4e4e38;
+        text-transform: uppercase;
+        font-size: 14px;
+    }
+    .trendhead {
+         display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .trendhead h1{
+        margin-top: o;
+    }
+    .cardinfo{
+        display: flex;
+        justify-content: space-between;
+        background-color: #f3f3ee;
+        align-items: center;
+        padding: 5px 25px;
+        border-radius: 20px
+        
+    }
+    .cardinfo img {
+        width: 50px;
+       
+    }
+    .card {
+        width: 300px;
+        background-color: #f3f3ee;
+        border-radius: 20px
+    }
+    .img {
+        border-radius: 20px ;
+    }
+    .trendcards {
+        display: flex;
+        gap: 25px;
+    }
